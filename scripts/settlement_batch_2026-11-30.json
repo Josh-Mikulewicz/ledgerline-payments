@@ -1,0 +1,211 @@
+{
+  "batch_id": "stl_2026-11-30_us",
+  "currency": "USD",
+  "charges": [
+    {
+      "charge_id": "ch_90001",
+      "merchant_id": "m_1002",
+      "gross": 2450
+    },
+    {
+      "charge_id": "ch_90002",
+      "merchant_id": "m_1002",
+      "gross": 1000
+    },
+    {
+      "charge_id": "ch_90003",
+      "merchant_id": "m_1001",
+      "gross": 15000
+    },
+    {
+      "charge_id": "ch_90004",
+      "merchant_id": "m_1001",
+      "gross": 12000
+    },
+    {
+      "charge_id": "ch_90005",
+      "merchant_id": "m_1003",
+      "gross": 1000
+    },
+    {
+      "charge_id": "ch_90006",
+      "merchant_id": "m_1003",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90007",
+      "merchant_id": "m_1001",
+      "gross": 1999
+    },
+    {
+      "charge_id": "ch_90008",
+      "merchant_id": "m_1002",
+      "gross": 899
+    },
+    {
+      "charge_id": "ch_90009",
+      "merchant_id": "m_1001",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90010",
+      "merchant_id": "m_1001",
+      "gross": 15000
+    },
+    {
+      "charge_id": "ch_90011",
+      "merchant_id": "m_1002",
+      "gross": 1000
+    },
+    {
+      "charge_id": "ch_90012",
+      "merchant_id": "m_1003",
+      "gross": 1999
+    },
+    {
+      "charge_id": "ch_90013",
+      "merchant_id": "m_1001",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90014",
+      "merchant_id": "m_1001",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90015",
+      "merchant_id": "m_1003",
+      "gross": 899
+    },
+    {
+      "charge_id": "ch_90016",
+      "merchant_id": "m_1001",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90017",
+      "merchant_id": "m_1001",
+      "gross": 15000
+    },
+    {
+      "charge_id": "ch_90018",
+      "merchant_id": "m_1001",
+      "gross": 7400
+    },
+    {
+      "charge_id": "ch_90019",
+      "merchant_id": "m_1002",
+      "gross": 2450
+    },
+    {
+      "charge_id": "ch_90020",
+      "merchant_id": "m_1003",
+      "gross": 1999
+    },
+    {
+      "charge_id": "ch_90021",
+      "merchant_id": "m_1003",
+      "gross": 7400
+    },
+    {
+      "charge_id": "ch_90022",
+      "merchant_id": "m_1003",
+      "gross": 2450
+    },
+    {
+      "charge_id": "ch_90023",
+      "merchant_id": "m_1001",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90024",
+      "merchant_id": "m_1003",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90025",
+      "merchant_id": "m_1002",
+      "gross": 1999
+    },
+    {
+      "charge_id": "ch_90026",
+      "merchant_id": "m_1003",
+      "gross": 1999
+    },
+    {
+      "charge_id": "ch_90027",
+      "merchant_id": "m_1003",
+      "gross": 1000
+    },
+    {
+      "charge_id": "ch_90417",
+      "merchant_id": "m_1001",
+      "gross": 2500
+    },
+    {
+      "charge_id": "ch_90028",
+      "merchant_id": "m_1003",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90029",
+      "merchant_id": "m_1002",
+      "gross": 15000
+    },
+    {
+      "charge_id": "ch_90030",
+      "merchant_id": "m_1002",
+      "gross": 12000
+    },
+    {
+      "charge_id": "ch_90031",
+      "merchant_id": "m_1002",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90032",
+      "merchant_id": "m_1002",
+      "gross": 12000
+    },
+    {
+      "charge_id": "ch_90033",
+      "merchant_id": "m_1002",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90034",
+      "merchant_id": "m_1001",
+      "gross": 4999
+    },
+    {
+      "charge_id": "ch_90035",
+      "merchant_id": "m_1001",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90036",
+      "merchant_id": "m_1002",
+      "gross": 15000
+    },
+    {
+      "charge_id": "ch_90037",
+      "merchant_id": "m_1002",
+      "gross": 12000
+    },
+    {
+      "charge_id": "ch_90038",
+      "merchant_id": "m_1003",
+      "gross": 3200
+    },
+    {
+      "charge_id": "ch_90039",
+      "merchant_id": "m_1002",
+      "gross": 650
+    },
+    {
+      "charge_id": "ch_90040",
+      "merchant_id": "m_1001",
+      "gross": 1999
+    }
+  ]
+}
