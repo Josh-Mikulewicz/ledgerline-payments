@@ -8,4 +8,4 @@ python -m pytest          # all tests pass
 python scripts/replay_incident.py   # reproduces incident SENTRY-4821
 ```
 
-See `docs/ARCHITECTURE.md` and `docs/ON_CALL.md`. The open incident is in `incidents/SENTRY-4821.md`.
+See `docs/ARCHITECTURE.md` and `docs/ON_CALL.md`. The open incident is in `incidents/SENTRY-4821.md`. The agent that responds to incidents is described in `docs/INCIDENT_RESPONDER.md`.
